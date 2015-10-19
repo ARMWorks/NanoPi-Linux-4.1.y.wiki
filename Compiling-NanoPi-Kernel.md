@@ -6,6 +6,7 @@ If you would like to customize the kernel for your NanoPi, you will need to comp
 
 ###Set Up###
 First off, you'll need to make sure some packages are installed on your system.
+
     $ sudo apt-get install build-essential libncurses5
 
 There are 3 main steps for the build environment, downloading the kernel repo, downloading the toolchain and placing it in the right path, and then setting up some environment variables.
@@ -27,7 +28,7 @@ Save these settings in a text file such as KernelEnvVars.sh
     export PATH=$PATH:/opt/FriendlyARM/toolschain/4.5.1/bin
     export INSTALL_MOD_PATH=/path/to/dibs/targets/nanopi_overlay
 
-###Comiling Kernel###
+###Compiling The Kernel###
 First step is to load environment variables.
 
     $ source KernelEnvVars.sh
